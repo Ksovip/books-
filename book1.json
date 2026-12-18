@@ -2,10 +2,10 @@
   "books": [
     {
       "id": "book1",
-      "title": "မြန်မာ့ပုံပြင်",
-      "author": "စာရေးသူ",
+      "title": "မူရင်းစာအုပ်အမည်",
+      "author": "မူရင်းစာရေးသူ",
       "cover": "https://ksovip.github.io/books-/covers/book1.jpg",
-      "file": "https://ksovip.github.io/books-/books/book1.json"
+      "file": "https://ksovip.github.io/books-/book2.json"
     }
   ]
 }
